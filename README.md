@@ -1,0 +1,2 @@
+# Caste-and-Migration-Hate-Speech-Detection-in-Tamil-English-Code-Mixed-Social-Media-Texts
+Official code for EM-26 at LT-EDI@LDK 2025. This repository features fine-tuned XLM-RoBERTa-Large paired with specialized Tamil text normalization to detect caste and migration hate speech in Tamil-English code-mixed social datasets. The model captures explicit and implicit intent to achieve a 0.6567 macro F1-score.
